@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Funcoes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Funcoes",
+  "parent":{
+    "name":"Controladores",
+    "path":"folders/Controladores.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
