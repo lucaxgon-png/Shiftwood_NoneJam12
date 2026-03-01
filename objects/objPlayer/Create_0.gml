@@ -4,7 +4,7 @@ hp = 3;
 //tempo sem dano 
 invencivel = false;
 dano = 0;
-danoTimer = 80;
+danoTimer = 60;
 
 	//hp método
 	damage = function()

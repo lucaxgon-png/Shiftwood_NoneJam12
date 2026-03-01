@@ -21,6 +21,11 @@
 	 global.pause = false;
  }
  
+ if (global.pause == false)
+		{
+			instance_destroy()
+		}
+ 
  //idioma
  if (idiomaAtual != global.idioma)
  {
